@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/main.css?v=b7a5d704f4">
-<link rel="stylesheet" href="/css/community-comments.css?v=f6f563e129">
+<link rel="stylesheet" href="/css/community-comments.css?v=d08ac6f186">
 
 <link rel="canonical" href="https://www.reverendinsanity.com.ng/wiki/gallery-file-art-bb4a50c1bc0b4f9f"></head>
 <body>
@@ -84,6 +84,7 @@
   <button id="rail-menu" title="Main menu"><svg><use href="#glyph-menu"/></svg></button>
   <div class="spacer"></div>
   <button id="rail-gear" class="rail-gear" title="Appearance" aria-label="Appearance settings"><svg><use href="#glyph-gear"/></svg></button>
+  <button id="rail-profile" title="Your account" aria-label="Your account" aria-expanded="false" aria-controls="profile-panel"><svg aria-hidden="true"><use href="#glyph-person"/></svg></button>
 </div>
 
 <aside class="drawer" id="drawer" aria-label="Site menu">
@@ -126,6 +127,11 @@
     <a href="https://www.tiktok.com/@godoffictionofficial" target="_blank" rel="noreferrer noopener" aria-label="TikTok"><svg><use href="#glyph-tiktok"/></svg></a>
   </div>
 </aside>
+<section class="profile-panel" id="profile-panel" aria-label="Your account" hidden>
+  <div class="profile-panel-intro"><span class="profile-panel-kicker">GU ZHEN REN · COMMUNITY</span><h2 id="profile-name">Your account</h2><p id="profile-description">Checking your sign-in…</p></div>
+  <div class="profile-panel-links"><a href="/wiki/discussion-center/"><svg aria-hidden="true"><use href="#glyph-talk"/></svg><span><strong>Talk</strong><small>Discussion Center</small></span><span aria-hidden="true">↗</span></a><div class="profile-coming"><svg aria-hidden="true"><use href="#glyph-history"/></svg><span><strong>Contributions</strong><small>Coming soon</small></span></div></div>
+  <div class="profile-panel-actions"><button id="profile-auth" type="button" disabled>Connecting…</button><p id="profile-status" role="status" aria-live="polite"></p></div>
+</section>
 <div class="settings-pop" id="settings-pop" role="dialog" aria-label="Appearance settings">
   <h5>Text</h5><div class="seg" data-pref="text"><button data-v="small">Small</button><button data-v="standard" class="on">Standard</button><button data-v="large">Large</button></div>
   <h5>Color</h5><div class="seg" data-pref="color"><button data-v="auto" class="on">Auto</button><button data-v="light">Light</button><button data-v="dark" class="darkchip">Dark</button></div>
@@ -666,7 +672,7 @@ window.OMNIARCH_ARTICLES = {
 <script src="/js/gallery.js?v=8c48b608ac"></script>
 <script src="/js/app.js?v=7d649a89ba"></script>
 <script src="/js/community-config.js?v=ce2cacfac2"></script>
-<script src="/js/community-comments.js?v=15a7c21b15"></script>
+<script src="/js/community-comments.js?v=4befe07802"></script>
 <script src="/js/ui.js?v=984d538950"></script>
 </body>
 </html>
