@@ -1,0 +1,58 @@
+name: Private export test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Read private source
+        env:
+          SOURCE_TOKEN: ${{ secrets.PRIVATE_SOURCE_READ_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -z "$SOURCE_TOKEN" ]; then
+            echo 'PRIVATE_SOURCE_READ_TOKEN is not configured.'
+            exit 1
+          fi
+          export GIT_CONFIG_COUNT=1
+          export GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$SOURCE_TOKEN" | base64 -w0)"
+          if ! git clone --quiet --depth 1 --single-branch --branch main https://github.com/TheOmniarch-god/Reverend-Insanity.git source > "$RUNNER_TEMP/clone.log" 2>&1; then
+            echo 'Private checkout failed. Check the token repository access and expiry.'
+            exit 1
+          fi
+          unset SOURCE_TOKEN GIT_CONFIG_COUNT GIT_CONFIG_KEY_0 GIT_CONFIG_VALUE_0
+          echo 'Private checkout succeeded.'
+
+      - name: Build and check without publishing
+        working-directory: source
+        shell: bash
+        run: |
+          set -euo pipefail
+          # Public workflow logs must not expose private-source diagnostics.
+          if ! (
+            npm ci --prefix community --no-audit --no-fund
+            node scripts/generate-community-article-pages.cjs --check
+            node scripts/check-community-bundle.cjs
+            python3 -m pip install --quiet 'Pillow==13.0.0'
+            node scripts/export-pages.cjs --custom-domain
+            python3 scripts/check-pages.py
+            python3 tests/share-cards.py
+            node tests/catalogue.cjs
+            test "$(cat dist/CNAME)" = 'reverendinsanity.com.ng'
+          ) > "$RUNNER_TEMP/private-export-test.log" 2>&1; then
+            echo 'Export or validation failed; no files were published.'
+            exit 1
+          fi
+          echo 'Export and checks passed. Nothing was published or uploaded.'
