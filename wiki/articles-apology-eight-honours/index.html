@@ -20,21 +20,22 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="The Eight Honours and Eight Disgraces | Gu Zhen Ren Encyclopedia | Reverend Insanity">
 <meta property="og:description" content="A closer look at the 2006 moral campaign, its public presence and its appearance in a statement by Gu Zhen Ren.">
-<meta property="og:image" content="https://www.reverendinsanity.com.ng/assets/og-image.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image" content="https://www.reverendinsanity.com.ng/assets/inline/gu-seal-icon.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1024">
 <meta property="og:url" content="https://www.reverendinsanity.com.ng/wiki/articles-apology-eight-honours">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://www.reverendinsanity.com.ng/assets/og-image.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://www.reverendinsanity.com.ng/assets/inline/gu-seal-icon.png">
 <link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" href="/assets/inline/gu-seal-icon.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/brand/gu-favicon-96.png">
 <link rel="shortcut icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/assets/inline/gu-seal-icon.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Gu Zhen Ren Encyclopedia","url":"https://www.reverendinsanity.com.ng/","logo":"https://www.reverendinsanity.com.ng/assets/inline/gu-seal-icon.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Gu Zhen Ren Encyclopedia","alternateName":"Reverend Insanity Encyclopedia","url":"https://www.reverendinsanity.com.ng/"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Dancing+Script:wght@600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/main.css?v=1379d9e8d6">
+<link rel="stylesheet" href="/css/main.css?v=d4a4b61ac6">
 <link rel="stylesheet" href="/css/community-comments.css?v=24d214b1d4">
 
 <link rel="canonical" href="https://www.reverendinsanity.com.ng/wiki/articles-apology-eight-honours"></head>
@@ -161,7 +162,7 @@
 </header>
 
 <!-- ================================================= MAIN PAGE ================================================= -->
-<div class="page" id="main-view">
+<template id="home-template"><div class="page" id="main-view">
 
   <div class="tg-mainpage-header">
     <div class="tg-mainpage-content">
@@ -333,7 +334,7 @@
           <li><a href="/wiki/spring-autumn-cicada">Spring Autumn Cicada</a><small>Time &amp; rebirth · <a class="chapter-reference" href="/reader/chapter-1/">Ch. 1</a></small></li>
           <li><a href="/wiki/moonlight-gu">Moonlight Gu</a><small>The clan emblem · <a class="chapter-reference" href="/reader/chapter-8/">Ch. 8</a></small></li>
           <li><a href="/wiki/liquor-worm">Liquor Worm</a><small>A hidden inheritance · <a class="chapter-reference" href="/reader/chapter-7/">Ch. 7</a></small></li>
-          <li><a href="/wiki/hope-gu">Hope Gu</a><small>Ren Zu’s companion · <a class="chapter-reference" href="/reader/chapter-5/">Ch. 5</a></small></li>
+          <li><a href="/wiki/hope-gu">Hope Gu</a> <small>Ren Zu’s companion · <a class="chapter-reference" href="/reader/chapter-5/">Ch. 5</a></small></li>
         </ul>
         <p class="home-panel-more"><a href="/wiki/gu">Browse Gu →</a> <a href="/wiki/cultivation">Cultivation →</a></p>
       </section>
@@ -355,7 +356,7 @@
         <p>Explore the story of the first human and the Gu he encounters.</p>
         <ul class="home-link-list">
           <li><a href="/wiki/ren-zu">Ren Zu</a><small>The first human · <a class="chapter-reference" href="/reader/chapter-5/">Ch. 5</a></small></li>
-          <li><a href="/wiki/hope-gu">Hope Gu</a><small>Hope opens the aperture</small></li>
+          <li><a href="/wiki/hope-gu">Hope Gu</a> <small>Hope opens the aperture</small></li>
           <li><a href="/wiki/ancestral-path">The Ancestral Path</a><small>Explore the companion scripture</small></li>
           <li><a href="/wiki/the-legends-of-ren-zu">The Legends of Ren Zu</a><small>Stories, figures and themes</small></li>
         </ul>
@@ -420,8 +421,9 @@
   </div>
 </div>
 
+</template><script>(function(){var t=document.getElementById("home-template");t.before(t.content);t.remove();})();</script>
 <!-- ================================================= ARTICLE VIEW ================================================= -->
-<div class="wiki-view" id="wiki-view" hidden>
+<div class="wiki-view" id="wiki-view">
   <header class="wiki-topbar" id="wiki-topbar">
     <a class="wiki-topbar-home" href="/mainpage/" aria-label="Back to the main page"><span class="wiki-topbar-logo" id="wiki-topbar-logo"></span></a>
     <span class="wiki-topbar-title" id="wiki-topbar-title" aria-hidden="true"></span>
@@ -429,7 +431,7 @@
   <div class="wiki-crumb" id="wiki-crumb" hidden><a href="/mainpage/">← Main Page</a><span>·</span><span id="crumb-here">Article</span></div>
   <div class="wiki-hero" id="wiki-hero">
     <div class="wiki-hero-inner">
-      <h1 id="wiki-title">Article</h1>
+      <h1 id="wiki-title">The Eight Honours and Eight Disgraces</h1>
       <div class="wiki-sub" id="wiki-sub">From the Gu Zhen Ren Encyclopedia</div>
       <div class="page-tools" id="page-tools"><a data-act="share" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l7 7-7 7v-4c-5 0-8 1.5-10 6 1-6 4-10 10-11z" fill="currentColor"/></svg><span class="lbl">Share</span></a><a data-act="talk" href="/wiki/discussion-center/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v12H8l-5 4z" fill="currentColor"/></svg><span class="lbl">Discussion</span></a><a data-act="watch" href="#" hidden><span class="lbl">☆ Save</span></a><a data-act="search" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="lbl">Search</span></a></div>
     </div>
@@ -438,7 +440,7 @@
     </div>
   </div>
   <div class="wiki-cols">
-    <article class="wiki-article" id="wiki-article"></article>
+    <article class="wiki-article" id="wiki-article"><p>The <strong>Eight Honours and Eight Disgraces</strong> (八榮八恥, <em>ba rong ba chi</em>) were a set of paired moral instructions promoted across China in 2006. Each contrasts conduct presented as honourable with its supposed opposite. The campaign reached schools, workplaces and public spaces, forming part of a larger official effort to define the values of a “harmonious society.”</p><p>Years later, Gu Zhen Ren reproduced the eight pairs in a public statement apologising for a controversial chapter of <em>Reverend Insanity</em>. To understand why those lines are recognisable, it helps to look at the campaign in its own right before considering the novel.</p><h3>Who introduced the idea?</h3><figure class="news-history-image news-history-portrait"><img src="/assets/inline/hu-jintao-2011-roberto-stuckert-filho.jpg" width="500" height="638" loading="lazy" alt="Hu Jintao in Beijing in 2011"><figcaption>Hu Jintao in Beijing, 2011. Photograph by Roberto Stuckert Filho / Presidência da República, via <a href="https://commons.wikimedia.org/wiki/File:Chinese_President_Hu_Jintao_in_2011.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>. Resized from the original; the photograph is not from the 2006 speech.</figcaption></figure><p>On 4 March 2006, Hu Jintao, then China’s president and Communist Party general secretary, set out eight standards of honour and disgrace during a meeting with delegates to the Chinese People’s Political Consultative Conference. Political scientist Alice Miller describes them as a foundation for civic ethics within the leadership’s wider programme for a socialist harmonious society. They were formally promoted as the <em>socialist concept of honour and disgrace</em>. <a href="https://www.hoover.org/sites/default/files/research/docs/clm20am.pdf">[1]</a></p><p>The campaign responded to official concern about social trust, corruption and the uneven consequences of rapid economic change. Its language joined familiar ethical appeals, such as honesty and mutual help, to explicitly political expectations, including patriotism, service to the people, and obedience to law and discipline. Its eight pairings were designed to be short and memorable, not to resolve the practical question of who decides what counts as a violation.</p><h3>The eight pairs</h3><p>The following is a concise English rendering of the eight principles. English versions differ: the official Xinhua summary, for example, renders the science pairing as “follow science; discard superstition,” while other translations contrast science with ignorance. <a href="https://web.archive.org/web/20080303120342/http:/news3.xinhuanet.com/english/2006-10/18/content_5220576.htm">[2]</a></p><ol class="news-principles"><li><strong>Love the country;</strong> do not harm it.</li><li><strong>Serve the people;</strong> do not turn away from them.</li><li><strong>Uphold science;</strong> reject ignorance.</li><li><strong>Work diligently;</strong> do not be idle and averse to work.</li><li><strong>Unite and help one another;</strong> do not profit at others’ expense.</li><li><strong>Be honest and trustworthy;</strong> do not sacrifice integrity for profit.</li><li><strong>Observe law and discipline;</strong> do not break them.</li><li><strong>Work hard and live plainly;</strong> do not indulge in extravagance.</li></ol><p>The Chinese uses the repeated construction 以…為榮, 以…為恥: treating one thing as honour and its opposite as disgrace. The parallel wording makes the list suitable for recitation. The campaign’s English name is also translated as “Eight Honours and Eight Shames”; the differing words do not indicate a different set of principles.</p><h3>From political slogan to everyday surroundings</h3><figure class="news-history-image"><img src="/assets/inline/eight-honours-haikou-school-banner.jpg" width="1600" height="1200" loading="lazy" alt="A banner displaying the eight honours and eight shames near a school in Haikou"><figcaption>A banner bearing the principles near a school in Haikou, Hainan. The photographer dated it 18 August 2006, though the camera metadata differs. Photograph: Watashiwabakayo, public domain, via <a href="https://commons.wikimedia.org/wiki/File:Eight_Honors_and_Eight_Shames_sign.jpeg">Wikimedia Commons</a>.</figcaption></figure><p>The campaign was not confined to a single speech. In March 2006, <a href="https://www.irishtimes.com/news/china-combats-moral-disgraces-1.1289379">The Irish Times</a> reported on public events in Beijing, volunteer activities and printed posters. Contemporary reporting also described the principles appearing in educational material and children’s rhymes. A photograph of a school-area banner in Haikou gives one concrete example of the slogans in the built environment, although it cannot establish how everyone there responded to them. <a href="https://www.koreajoongangdaily.com/opinion/observertouting-chinas-moral-minority/10594703">[3]</a></p><p>By October 2006, the Communist Party had incorporated the socialist sense of honour and disgrace into its discussion of a broader socialist core value system. Xinhua reported that the system was to be integrated into education and the promotion of ethics. This was a political programme as well as a list of personal virtues: it linked individual conduct to the state’s vision of order and social harmony. <a href="https://web.archive.org/web/20080303120342/http:/news3.xinhuanet.com/english/2006-10/18/content_5220576.htm">[2]</a></p><h3>Reception and criticism</h3><p>Accounts of the campaign differed. Some observers welcomed a reminder of integrity amid rapid commercialisation; others questioned whether slogans could address the incentives behind corruption or inequality. Reporting in 2006 noted public frustration with dishonest officials, while a later research discussion by Thomas Boutonnet interpreted the campaign as an attempt to discourage consumerism and respond to concerns about social stability. These are interpretations and reported reactions, not a reliable measure of what all Chinese citizens thought. <a href="https://www.irishtimes.com/news/china-combats-moral-disgraces-1.1289379">[4]</a> <a href="https://www.wgtn.ac.nz/chinaresearchcentre/programmes-and-projects/seminars/2013/shame-on-those-who-wallow-in-luxury,-extravagance,-pleasures-and-leisure-president-hu-jintaos-crusade-against-consumerism">[5]</a></p><p>Commentators have compared the maxims with older moral teaching. Miller cautions against treating the campaign as simply a restoration of Confucianism: similarities in public moral instruction do not erase differences in political setting and content. The list is best understood as a 2006 Communist Party initiative drawing on a longer history of organised moral campaigns. <a href="https://www.hoover.org/sites/default/files/research/docs/clm20am.pdf">[1]</a></p><h3>Why the code appears in Gu Zhen Ren’s statement</h3><p>In the <a href="https://tw.hjwzw.com/Book/Read/32808,6827762">public statement preserved by Golden House</a>, Gu Zhen Ren apologises for an “inappropriate” passage in Volume 2, Chapter 27, says editors corrected him, and reports revisions to Chapters 27, 28, 32 and 34 on Qidian. He reproduces the eight principles, discusses the portrayal of evil in fiction, offers age-based warnings, and ends with an appeal for the book to endure as a witness to freedom of speech online. The <a href="/wiki/author-writing-326/">full statement</a> is available in the Author’s Archive.</p><p>The surviving <a href="https://tw.hjwzw.com/Book/Read/32808,6691610">Golden House copy of Chapter 27</a> depicts Fang Yuan sacrificing the Bai clan siblings in a fire to refine Bone Flesh Unity Gu. The statement identifies the chapter but does not specify a particular sentence or supply the editors’ instructions. The mirror’s survival does not establish when it captured the text, whether it preserves an uncensored original, or the exact changes made on Qidian.</p><p>The juxtaposition of a public moral code, a novel about a ruthless protagonist and an appeal to freedom of speech can invite an ironic reading. It can also be read as self-defence or an attempt to comply with editorial expectations. We have not found evidence establishing the author’s intended tone or an order from a government official to issue this particular statement. Those possibilities should not be presented as established fact.</p></article>
     <section class="profile-panel" id="profile-panel" aria-label="Your account" hidden>
   <div class="signup-welcome"><div><h2 class="signup-welcome-title"><span class="signup-welcome-large">WELCOME <em>to</em></span> <span class="signup-welcome-line">GU ZHEN REN ENCYCLOPEDIA</span></h2></div><div class="signup-art-controls"><a id="signup-art-credit" href="/wiki/gallery-file-ordinary-abyss/">Ren Zu in the Ordinary Abyss · Art: Ullasseu ↗</a></div></div>
   <div class="profile-panel-intro"><div class="account-avatar" id="profile-avatar" aria-hidden="true">G</div><div><span class="profile-panel-kicker">YOUR ACCOUNT</span><h1 id="profile-name">Your account</h1><p id="profile-username-label" hidden></p><p id="profile-description">Checking your sign-in…</p></div><a class="profile-edit-shortcut" id="profile-open-edit" href="/wiki/account-edit/" hidden>Edit profile</a></div>
@@ -828,7 +830,7 @@ window.OMNIARCH_ARTICLES = {
 <script defer src="/js/news-data.js?v=5fe20dd2ba"></script>
 <script defer src="/js/donghua-data.js?v=e0752302fa"></script>
 <script defer src="/js/gallery.js?v=a5938266a7"></script>
-<script defer src="/js/app.js?v=135430c650"></script>
+<script defer src="/js/app.js?v=5dc94f5910"></script>
 <script defer src="/js/page-previews.js?v=bbcb243460"></script>
 <script defer src="/js/auth-return.js?v=a1c646c28f"></script>
 <script defer src="/js/community-config.js?v=ce2cacfac2"></script>

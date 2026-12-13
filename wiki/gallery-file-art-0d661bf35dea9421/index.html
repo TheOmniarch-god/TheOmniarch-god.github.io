@@ -16,10 +16,10 @@
 <style>.initial-wiki-route #main-view { display: none !important; }</style>
 <link rel="preload" href="/js/gallery-data.js?v=a86a015da0" as="script">
 <title>Fang Yuan, copy 3, 十转净网蛊的漏网之鱼 | Gu Zhen Ren Encyclopedia | Reverend Insanity</title>
-<meta name="description" content="Fang Yuan, copy 3, 十转净网蛊的漏网之鱼 | Gu Zhen Ren Encyclopedia | Reverend Insanity">
+<meta name="description" content="Fang Yuan, copy 3, 十转净网蛊的漏网之鱼">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Fang Yuan, copy 3, 十转净网蛊的漏网之鱼 | Gu Zhen Ren Encyclopedia | Reverend Insanity">
-<meta property="og:description" content="Fang Yuan, copy 3, 十转净网蛊的漏网之鱼 | Gu Zhen Ren Encyclopedia | Reverend Insanity">
+<meta property="og:description" content="Fang Yuan, copy 3, 十转净网蛊的漏网之鱼">
 <meta property="og:image" content="https://www.reverendinsanity.com.ng/assets/share/art-0d661bf35dea9421.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -27,14 +27,15 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.reverendinsanity.com.ng/assets/share/art-0d661bf35dea9421.jpg">
 <link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" href="/assets/inline/gu-seal-icon.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/brand/gu-favicon-96.png">
 <link rel="shortcut icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/assets/inline/gu-seal-icon.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Gu Zhen Ren Encyclopedia","url":"https://www.reverendinsanity.com.ng/","logo":"https://www.reverendinsanity.com.ng/assets/inline/gu-seal-icon.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Gu Zhen Ren Encyclopedia","alternateName":"Reverend Insanity Encyclopedia","url":"https://www.reverendinsanity.com.ng/"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Dancing+Script:wght@600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/main.css?v=1379d9e8d6">
+<link rel="stylesheet" href="/css/main.css?v=d4a4b61ac6">
 <link rel="stylesheet" href="/css/community-comments.css?v=24d214b1d4">
 
 <link rel="canonical" href="https://www.reverendinsanity.com.ng/wiki/gallery-file-art-0d661bf35dea9421"></head>
@@ -161,7 +162,7 @@
 </header>
 
 <!-- ================================================= MAIN PAGE ================================================= -->
-<div class="page" id="main-view">
+<template id="home-template"><div class="page" id="main-view">
 
   <div class="tg-mainpage-header">
     <div class="tg-mainpage-content">
@@ -333,7 +334,7 @@
           <li><a href="/wiki/spring-autumn-cicada">Spring Autumn Cicada</a><small>Time &amp; rebirth · <a class="chapter-reference" href="/reader/chapter-1/">Ch. 1</a></small></li>
           <li><a href="/wiki/moonlight-gu">Moonlight Gu</a><small>The clan emblem · <a class="chapter-reference" href="/reader/chapter-8/">Ch. 8</a></small></li>
           <li><a href="/wiki/liquor-worm">Liquor Worm</a><small>A hidden inheritance · <a class="chapter-reference" href="/reader/chapter-7/">Ch. 7</a></small></li>
-          <li><a href="/wiki/hope-gu">Hope Gu</a><small>Ren Zu’s companion · <a class="chapter-reference" href="/reader/chapter-5/">Ch. 5</a></small></li>
+          <li><a href="/wiki/hope-gu">Hope Gu</a> <small>Ren Zu’s companion · <a class="chapter-reference" href="/reader/chapter-5/">Ch. 5</a></small></li>
         </ul>
         <p class="home-panel-more"><a href="/wiki/gu">Browse Gu →</a> <a href="/wiki/cultivation">Cultivation →</a></p>
       </section>
@@ -355,7 +356,7 @@
         <p>Explore the story of the first human and the Gu he encounters.</p>
         <ul class="home-link-list">
           <li><a href="/wiki/ren-zu">Ren Zu</a><small>The first human · <a class="chapter-reference" href="/reader/chapter-5/">Ch. 5</a></small></li>
-          <li><a href="/wiki/hope-gu">Hope Gu</a><small>Hope opens the aperture</small></li>
+          <li><a href="/wiki/hope-gu">Hope Gu</a> <small>Hope opens the aperture</small></li>
           <li><a href="/wiki/ancestral-path">The Ancestral Path</a><small>Explore the companion scripture</small></li>
           <li><a href="/wiki/the-legends-of-ren-zu">The Legends of Ren Zu</a><small>Stories, figures and themes</small></li>
         </ul>
@@ -420,8 +421,9 @@
   </div>
 </div>
 
+</template><script>(function(){var t=document.getElementById("home-template");t.before(t.content);t.remove();})();</script>
 <!-- ================================================= ARTICLE VIEW ================================================= -->
-<div class="wiki-view" id="wiki-view" hidden>
+<div class="wiki-view" id="wiki-view">
   <header class="wiki-topbar" id="wiki-topbar">
     <a class="wiki-topbar-home" href="/mainpage/" aria-label="Back to the main page"><span class="wiki-topbar-logo" id="wiki-topbar-logo"></span></a>
     <span class="wiki-topbar-title" id="wiki-topbar-title" aria-hidden="true"></span>
@@ -429,7 +431,7 @@
   <div class="wiki-crumb" id="wiki-crumb" hidden><a href="/mainpage/">← Main Page</a><span>·</span><span id="crumb-here">Article</span></div>
   <div class="wiki-hero" id="wiki-hero">
     <div class="wiki-hero-inner">
-      <h1 id="wiki-title">Article</h1>
+      <h1 id="wiki-title">Fang Yuan, copy 3, 十转净网蛊的漏网之鱼</h1>
       <div class="wiki-sub" id="wiki-sub">From the Gu Zhen Ren Encyclopedia</div>
       <div class="page-tools" id="page-tools"><a data-act="share" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l7 7-7 7v-4c-5 0-8 1.5-10 6 1-6 4-10 10-11z" fill="currentColor"/></svg><span class="lbl">Share</span></a><a data-act="talk" href="/wiki/discussion-center/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v12H8l-5 4z" fill="currentColor"/></svg><span class="lbl">Discussion</span></a><a data-act="watch" href="#" hidden><span class="lbl">☆ Save</span></a><a data-act="search" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="lbl">Search</span></a></div>
     </div>
@@ -828,7 +830,7 @@ window.OMNIARCH_ARTICLES = {
 <script defer src="/js/news-data.js?v=5fe20dd2ba"></script>
 <script defer src="/js/donghua-data.js?v=e0752302fa"></script>
 <script defer src="/js/gallery.js?v=a5938266a7"></script>
-<script defer src="/js/app.js?v=135430c650"></script>
+<script defer src="/js/app.js?v=5dc94f5910"></script>
 <script defer src="/js/page-previews.js?v=bbcb243460"></script>
 <script defer src="/js/auth-return.js?v=a1c646c28f"></script>
 <script defer src="/js/community-config.js?v=ce2cacfac2"></script>

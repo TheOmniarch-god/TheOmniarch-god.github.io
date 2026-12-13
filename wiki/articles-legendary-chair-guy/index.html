@@ -16,25 +16,26 @@
 <style>.initial-wiki-route #main-view { display: none !important; }</style>
 <link rel="preload" href="/js/gallery-data.js?v=a86a015da0" as="script">
 <title>The Legendary Chair Guy | Gu Zhen Ren Encyclopedia | Reverend Insanity</title>
-<meta name="description" content="For years, fans crowned a painting of a stranger sitting in a chair as the definitive face of Fang Yuan. The man in the chair is Sun Tuo, drawn by Ibuki Sa">
+<meta name="description" content="For years, fans crowned a painting of a stranger sitting in a chair as the definitive face of Fang Yuan.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="The Legendary Chair Guy | Gu Zhen Ren Encyclopedia | Reverend Insanity">
-<meta property="og:description" content="For years, fans crowned a painting of a stranger sitting in a chair as the definitive face of Fang Yuan. The man in the chair is Sun Tuo, drawn by Ibuki Sa">
-<meta property="og:image" content="https://www.reverendinsanity.com.ng/assets/og-image.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:description" content="For years, fans crowned a painting of a stranger sitting in a chair as the definitive face of Fang Yuan.">
+<meta property="og:image" content="https://www.reverendinsanity.com.ng/assets/inline/gu-seal-icon.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1024">
 <meta property="og:url" content="https://www.reverendinsanity.com.ng/wiki/articles-legendary-chair-guy">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://www.reverendinsanity.com.ng/assets/og-image.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://www.reverendinsanity.com.ng/assets/inline/gu-seal-icon.png">
 <link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" href="/assets/inline/gu-seal-icon.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/brand/gu-favicon-96.png">
 <link rel="shortcut icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/assets/inline/gu-seal-icon.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Gu Zhen Ren Encyclopedia","url":"https://www.reverendinsanity.com.ng/","logo":"https://www.reverendinsanity.com.ng/assets/inline/gu-seal-icon.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Gu Zhen Ren Encyclopedia","alternateName":"Reverend Insanity Encyclopedia","url":"https://www.reverendinsanity.com.ng/"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Dancing+Script:wght@600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/main.css?v=1379d9e8d6">
+<link rel="stylesheet" href="/css/main.css?v=d4a4b61ac6">
 <link rel="stylesheet" href="/css/community-comments.css?v=24d214b1d4">
 
 <link rel="canonical" href="https://www.reverendinsanity.com.ng/wiki/articles-legendary-chair-guy"></head>
@@ -161,7 +162,7 @@
 </header>
 
 <!-- ================================================= MAIN PAGE ================================================= -->
-<div class="page" id="main-view">
+<template id="home-template"><div class="page" id="main-view">
 
   <div class="tg-mainpage-header">
     <div class="tg-mainpage-content">
@@ -333,7 +334,7 @@
           <li><a href="/wiki/spring-autumn-cicada">Spring Autumn Cicada</a><small>Time &amp; rebirth · <a class="chapter-reference" href="/reader/chapter-1/">Ch. 1</a></small></li>
           <li><a href="/wiki/moonlight-gu">Moonlight Gu</a><small>The clan emblem · <a class="chapter-reference" href="/reader/chapter-8/">Ch. 8</a></small></li>
           <li><a href="/wiki/liquor-worm">Liquor Worm</a><small>A hidden inheritance · <a class="chapter-reference" href="/reader/chapter-7/">Ch. 7</a></small></li>
-          <li><a href="/wiki/hope-gu">Hope Gu</a><small>Ren Zu’s companion · <a class="chapter-reference" href="/reader/chapter-5/">Ch. 5</a></small></li>
+          <li><a href="/wiki/hope-gu">Hope Gu</a> <small>Ren Zu’s companion · <a class="chapter-reference" href="/reader/chapter-5/">Ch. 5</a></small></li>
         </ul>
         <p class="home-panel-more"><a href="/wiki/gu">Browse Gu →</a> <a href="/wiki/cultivation">Cultivation →</a></p>
       </section>
@@ -355,7 +356,7 @@
         <p>Explore the story of the first human and the Gu he encounters.</p>
         <ul class="home-link-list">
           <li><a href="/wiki/ren-zu">Ren Zu</a><small>The first human · <a class="chapter-reference" href="/reader/chapter-5/">Ch. 5</a></small></li>
-          <li><a href="/wiki/hope-gu">Hope Gu</a><small>Hope opens the aperture</small></li>
+          <li><a href="/wiki/hope-gu">Hope Gu</a> <small>Hope opens the aperture</small></li>
           <li><a href="/wiki/ancestral-path">The Ancestral Path</a><small>Explore the companion scripture</small></li>
           <li><a href="/wiki/the-legends-of-ren-zu">The Legends of Ren Zu</a><small>Stories, figures and themes</small></li>
         </ul>
@@ -420,8 +421,9 @@
   </div>
 </div>
 
+</template><script>(function(){var t=document.getElementById("home-template");t.before(t.content);t.remove();})();</script>
 <!-- ================================================= ARTICLE VIEW ================================================= -->
-<div class="wiki-view" id="wiki-view" hidden>
+<div class="wiki-view" id="wiki-view">
   <header class="wiki-topbar" id="wiki-topbar">
     <a class="wiki-topbar-home" href="/mainpage/" aria-label="Back to the main page"><span class="wiki-topbar-logo" id="wiki-topbar-logo"></span></a>
     <span class="wiki-topbar-title" id="wiki-topbar-title" aria-hidden="true"></span>
@@ -429,7 +431,7 @@
   <div class="wiki-crumb" id="wiki-crumb" hidden><a href="/mainpage/">← Main Page</a><span>·</span><span id="crumb-here">Article</span></div>
   <div class="wiki-hero" id="wiki-hero">
     <div class="wiki-hero-inner">
-      <h1 id="wiki-title">Article</h1>
+      <h1 id="wiki-title">The Legendary Chair Guy</h1>
       <div class="wiki-sub" id="wiki-sub">From the Gu Zhen Ren Encyclopedia</div>
       <div class="page-tools" id="page-tools"><a data-act="share" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l7 7-7 7v-4c-5 0-8 1.5-10 6 1-6 4-10 10-11z" fill="currentColor"/></svg><span class="lbl">Share</span></a><a data-act="talk" href="/wiki/discussion-center/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v12H8l-5 4z" fill="currentColor"/></svg><span class="lbl">Discussion</span></a><a data-act="watch" href="#" hidden><span class="lbl">☆ Save</span></a><a data-act="search" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="lbl">Search</span></a></div>
     </div>
@@ -438,7 +440,7 @@
     </div>
   </div>
   <div class="wiki-cols">
-    <article class="wiki-article" id="wiki-article"></article>
+    <article class="wiki-article" id="wiki-article"><p>Somewhere on Reddit, on a day like any other, someone finally asked the question that a thousand profile pictures had been quietly avoiding: <a href="https://www.reddit.com/r/ReverendInsanity/comments/1rbnmzn/who_is_this_legendary_chair_guy/" target="_blank" rel="noopener noreferrer">“Who is this legendary chair guy?”</a> It is, by a wide margin, the most-circulated “Fang Yuan” image the fandom has ever produced: a black-haired man in dark robes, reclining in an ornately carved wooden chair beneath a bare winter tree, hands folded, eyes closed, utterly at peace. It has been a Discord avatar, a phone wallpaper, a TikTok edit backdrop and the header image of more than one fan wiki. There is just one problem. It has never been Fang Yuan.</p><h3>Meet the real subject: Sun Tuo, who never asked for any of this</h3><p>The painting is the work of the Chinese illustrator <strong>Ibuki Satsuki</strong> (晨木鸩 / washanapple), created for <em>Shan He Ren Jian</em> (also catalogued under the title <em>Yi Chui Wu Yue Tiao Man Ji</em>), a slice-of-life comic collection following the everyday lives of characters from <em>Jian Wang 3</em>, a wuxia-themed Chinese MMORPG set in the Tang Dynasty. The man in the chair is <strong>Sun Tuo</strong>, sometimes transliterated <strong>Ah-Tuo</strong>, a character with no documented connection to <em>Reverend Insanity</em> at all. Ibuki Satsuki is, separately, a well-known illustrator in her own right: she has drawn official novel covers for other webnovels and is especially known for <em>Jian Wang 3</em> and <em>Gu Jian 3</em> fan art, but <a href="https://www.reddit.com/r/ReverendInsanity/comments/1b3f5jz/are_the_artworks_from_ibuki_satsuki_official/?tl=vi" target="_blank" rel="noopener noreferrer">she has never once drawn anything related to Gu Zhen Ren’s novel</a>. Readers on r/IbukiSatsukiArt confirm the same thing from the other direction: her actual bibliography is a list of <em>other</em> licensed illustration work, and Reverend Insanity is conspicuously, permanently, absent from it.</p><h3>How a stranger became the face of a demon lord</h3><p>The mechanism was mundane fandom physics. <em>Reverend Insanity</em> spent years as a text-only cult favorite: translated piecemeal, lacking an official manhua for most of its life, banned on its home platform, and never blessed with a wave of professional key art the way bigger webnovels were. Readers who wanted a face to put to the name went looking, and in the absence of anything official they reached for whatever handsome, black-robed, long-haired painting of a composed Chinese man they could find and simply <em>decided</em> it was him. One widely upvoted post on r/ReverendInsanity put it bluntly: <a href="https://www.reddit.com/r/ReverendInsanity/comments/1i8ldu9/we_ri_fans_have_all_reached_supreme_grandmaster/" target="_blank" rel="noopener noreferrer">“We RI fans have all reached supreme grandmaster level in theft path”</a>, cataloguing the chair portrait alongside several other images of Sun Tuo (one pouring wine, another sifting grain by a riverbank) that had all, separately, been annexed as “Fang Yuan.” As one commenter in a later thread summarized the whole affair: <em>“Back when we lacked arts so we named every male character with long black hair and black eyes Fang Yuan.”</em></p><blockquote>“Ironically, I had been anticipating this moment when Fang Yuan (or the man in the picture) would sit in the chair and relax like that. I thought he had achieved immortality, or accomplished his goal, or was simply resting for a while. So I read the entire novel and couldn’t find a written [scene] of it, only to discover later that it wasn’t actually Fang Yuan.”<cite>u/Low_Hat7118, r/ReverendInsanity</cite></blockquote><p>By the time the truth started resurfacing in earnest (repeatedly, patiently, by users citing the same two words, <a href="https://www.reddit.com/r/ReverendInsanity/comments/1tmvjva/whats_with_fang_yuan_and_the_chair_seriously/" target="_blank" rel="noopener noreferrer">“artist: Ibuki Satsuki, character: Sun Tuo”</a>), the chair portrait had already won. It was simply too good a piece of propaganda for a character built on reinvention to give up.</p><h3>LarpTok canonizes the theft</h3><p>The mix-up did not stay contained to Reddit. As <em>Reverend Insanity</em> clips spread across TikTok’s “LARP-core” philosophy-edit circuit, the chair image became the single most-used visual shorthand for Fang Yuan in edits captioned with his quotes, to the point that the mislabeling became a recognized meme in its own right. One TikTok, <a href="https://www.tiktok.com/@embershade94/video/7601257022264298774" target="_blank" rel="noopener noreferrer">“The viral Chair Guy meme” by @embershade94</a>, exists specifically to explain to newcomers why the “guy sitting on a chair” clip they keep seeing is not, technically, Fang Yuan at all. Others, like <a href="https://www.tiktok.com/discover/fang-yuan-true-fan-art" target="_blank" rel="noopener noreferrer">@peak__seeker’s “Chair Guy is not Fang Yuan? Explained”</a> and @kayrinn__’s breakdown of the misconception, turned correcting the record into content of its own. The confusion got thorough enough, and self-aware enough, that an entire satirical wiki entry now exists cataloguing “Fang Yuan (Chair Guy)” as a meme-powered entity in his own right, half-joking that he possesses “Absorption: he completely absorbed Sun Tuo’s identity; now his images are eternally associated with Fang Yuan.”</p><h3>The part where the mistake becomes the point</h3><p>Here is the thing worth sitting with, longer than anyone sat with that chair: Fang Yuan, as a character, has no fixed sense of self to betray in the first place. His entire arc is built on shedding identities. He wears other people’s faces with the Familiar Face Gu. He rebuilds his own body from scratch with the Sovereign Immortal Fetus Gu, inhabiting a form that is not his original one and was never meant to look like him. He transmigrates across five hundred years of his own life, splits his intentions across clones, and spends two thousand chapters proving that “Fang Yuan” was never a face, a body, or even a fixed set of memories; it is a method, a will, a position relative to everyone else’s plans. A character who is written to be infinitely replaceable, infinitely disguisable, and allergic to anything as rigid as a single canonical appearance was always going to be the easiest person in fiction to mistake for someone else. In a strange way, he can be everything, even beyond the boundaries of his own story, and the chair portrait is proof of just how far that reach extends.</p><p>So no: it was never Fang Yuan sitting in that chair. It was Sun Tuo, a character from a completely different work, by a completely different artist, for a completely different fandom. But the identity was not stolen only by the ignorance of fans scrambling for a reference image. Read the novel’s own logic back onto the mix-up, and it looks less like an accident and more like Fang Yuan doing to the internet exactly what he does to every grotto-heaven, inheritance and face he has ever taken: claiming something that was never his, quietly, patiently, until the claim became indistinguishable from the truth. The fandom did not steal Sun Tuo’s face for Fang Yuan. Fang Yuan, as a narrative gravity well, pulled it in, the same way he pulls in resources, bodies, luck and entire clans that were never his to take. If anyone “stole” this image, the thief with the better claim to the crime is the demon lord himself.</p><p>Read that way, the chair portrait stops being an embarrassing error and starts looking like one of the more sophisticated pieces of accidental literary criticism this fandom has ever produced. It is a symbol of Fang Yuan’s top ascension in fictional writing: a character so thoroughly defined by reinvention, theft and the hollowing-out of other people’s identities that his fandom reenacted his entire philosophy without realizing it, using a stranger’s portrait as the unwitting vessel. The brilliance of Gu Zhen Ren’s writing was never that Fang Yuan looks a certain way; it is that he does not need to. Somewhere, Sun Tuo is still sitting quietly in his chair, having never heard of Reverend Insanity, having become one of its most iconic pieces of unofficial canon anyway.</p><h3>Fang Yuan’s Stolen Clone Arts</h3><p>This chair portrait is the first entry under a tag we are starting on this wiki: <strong>Fang Yuan’s Stolen Clone Arts</strong>: a running record of images that fandom history has, at one point or another, crowned as Fang Yuan without his actual consent (or his artist’s). It is not a short list. A companion piece of Sun Tuo pouring wine by a riverbank has made the same journey. <a href="https://www.reddit.com/r/okbuddybaka/comments/1qxwa3n/top_5_chair_guys/" target="_blank" rel="noopener noreferrer">A “Top 5 chair guys” roundup</a> turned the phenomenon into its own meta-meme outside the fandom entirely. A red-robed figure with arms spread wide in flight has been claimed and disclaimed in the same breath more than once. One Reddit thread even compares the chair portrait’s aesthetic to a <em>completely unrelated</em> villain from a Mount Hua Sect manhwa, because at this point the image has been attributed to so many different properties that its actual origin keeps needing to be re-discovered. None of these pieces appear in this encyclopedia’s art gallery, for the same reason the chair portrait does not: they are not Reverend Insanity fan art. They are Reverend Insanity <em>folklore</em>: a second, informal canon made entirely of other people’s unrelated work, held together by nothing but how well it fits a character who was always going to outgrow his own illustrations.</p><h3>Where the real art lives</h3><p>None of this is a knock on the fandom’s actual artists, who exist, and whose work is both plentiful and properly credited. OSOT’s paintings, Kodoku Studio’s fan manhua, and dozens of Chinese illustrators represented in <a href="/wiki/gallery">this wiki’s gallery</a> have drawn Fang Yuan as himself, not borrowed, not misattributed, not quietly absorbed from somebody else’s comic. If you want to know what Fang Yuan actually looks like when an artist sits down and draws Reverend Insanity on purpose, that gallery is the place to look. The chair, as magnificent as it is, was never one of them.</p></article>
     <section class="profile-panel" id="profile-panel" aria-label="Your account" hidden>
   <div class="signup-welcome"><div><h2 class="signup-welcome-title"><span class="signup-welcome-large">WELCOME <em>to</em></span> <span class="signup-welcome-line">GU ZHEN REN ENCYCLOPEDIA</span></h2></div><div class="signup-art-controls"><a id="signup-art-credit" href="/wiki/gallery-file-ordinary-abyss/">Ren Zu in the Ordinary Abyss · Art: Ullasseu ↗</a></div></div>
   <div class="profile-panel-intro"><div class="account-avatar" id="profile-avatar" aria-hidden="true">G</div><div><span class="profile-panel-kicker">YOUR ACCOUNT</span><h1 id="profile-name">Your account</h1><p id="profile-username-label" hidden></p><p id="profile-description">Checking your sign-in…</p></div><a class="profile-edit-shortcut" id="profile-open-edit" href="/wiki/account-edit/" hidden>Edit profile</a></div>
@@ -828,7 +830,7 @@ window.OMNIARCH_ARTICLES = {
 <script defer src="/js/news-data.js?v=5fe20dd2ba"></script>
 <script defer src="/js/donghua-data.js?v=e0752302fa"></script>
 <script defer src="/js/gallery.js?v=a5938266a7"></script>
-<script defer src="/js/app.js?v=135430c650"></script>
+<script defer src="/js/app.js?v=5dc94f5910"></script>
 <script defer src="/js/page-previews.js?v=bbcb243460"></script>
 <script defer src="/js/auth-return.js?v=a1c646c28f"></script>
 <script defer src="/js/community-config.js?v=ce2cacfac2"></script>

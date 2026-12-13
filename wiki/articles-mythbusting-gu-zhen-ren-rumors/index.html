@@ -16,25 +16,26 @@
 <style>.initial-wiki-route #main-view { display: none !important; }</style>
 <link rel="preload" href="/js/gallery-data.js?v=a86a015da0" as="script">
 <title>Mythbusting Gu Zhen Ren: Six Rumors the Tieba Faithful Keep Having to Debunk | Gu Zhen Ren Encyclopedia | Reverend Insanity</title>
-<meta name="description" content="Type the author’s name into a mainstream Chinese search engine and nothing useful comes back. Into that silence, the fandom has poured secret endings, a Ja">
+<meta name="description" content="Type the author’s name into a mainstream Chinese search engine and nothing useful comes back.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Mythbusting Gu Zhen Ren: Six Rumors the Tieba Faithful Keep Having to Debunk | Gu Zhen Ren Encyclopedia | Reverend Insanity">
-<meta property="og:description" content="Type the author’s name into a mainstream Chinese search engine and nothing useful comes back. Into that silence, the fandom has poured secret endings, a Ja">
-<meta property="og:image" content="https://www.reverendinsanity.com.ng/assets/og-image.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:description" content="Type the author’s name into a mainstream Chinese search engine and nothing useful comes back.">
+<meta property="og:image" content="https://www.reverendinsanity.com.ng/assets/inline/gu-seal-icon.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1024">
 <meta property="og:url" content="https://www.reverendinsanity.com.ng/wiki/articles-mythbusting-gu-zhen-ren-rumors">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://www.reverendinsanity.com.ng/assets/og-image.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://www.reverendinsanity.com.ng/assets/inline/gu-seal-icon.png">
 <link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" href="/assets/inline/gu-seal-icon.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/brand/gu-favicon-96.png">
 <link rel="shortcut icon" href="/favicon.ico">
 <link rel="apple-touch-icon" href="/assets/inline/gu-seal-icon.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Gu Zhen Ren Encyclopedia","url":"https://www.reverendinsanity.com.ng/","logo":"https://www.reverendinsanity.com.ng/assets/inline/gu-seal-icon.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Gu Zhen Ren Encyclopedia","alternateName":"Reverend Insanity Encyclopedia","url":"https://www.reverendinsanity.com.ng/"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Dancing+Script:wght@600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/main.css?v=1379d9e8d6">
+<link rel="stylesheet" href="/css/main.css?v=d4a4b61ac6">
 <link rel="stylesheet" href="/css/community-comments.css?v=24d214b1d4">
 
 <link rel="canonical" href="https://www.reverendinsanity.com.ng/wiki/articles-mythbusting-gu-zhen-ren-rumors"></head>
@@ -161,7 +162,7 @@
 </header>
 
 <!-- ================================================= MAIN PAGE ================================================= -->
-<div class="page" id="main-view">
+<template id="home-template"><div class="page" id="main-view">
 
   <div class="tg-mainpage-header">
     <div class="tg-mainpage-content">
@@ -333,7 +334,7 @@
           <li><a href="/wiki/spring-autumn-cicada">Spring Autumn Cicada</a><small>Time &amp; rebirth · <a class="chapter-reference" href="/reader/chapter-1/">Ch. 1</a></small></li>
           <li><a href="/wiki/moonlight-gu">Moonlight Gu</a><small>The clan emblem · <a class="chapter-reference" href="/reader/chapter-8/">Ch. 8</a></small></li>
           <li><a href="/wiki/liquor-worm">Liquor Worm</a><small>A hidden inheritance · <a class="chapter-reference" href="/reader/chapter-7/">Ch. 7</a></small></li>
-          <li><a href="/wiki/hope-gu">Hope Gu</a><small>Ren Zu’s companion · <a class="chapter-reference" href="/reader/chapter-5/">Ch. 5</a></small></li>
+          <li><a href="/wiki/hope-gu">Hope Gu</a> <small>Ren Zu’s companion · <a class="chapter-reference" href="/reader/chapter-5/">Ch. 5</a></small></li>
         </ul>
         <p class="home-panel-more"><a href="/wiki/gu">Browse Gu →</a> <a href="/wiki/cultivation">Cultivation →</a></p>
       </section>
@@ -355,7 +356,7 @@
         <p>Explore the story of the first human and the Gu he encounters.</p>
         <ul class="home-link-list">
           <li><a href="/wiki/ren-zu">Ren Zu</a><small>The first human · <a class="chapter-reference" href="/reader/chapter-5/">Ch. 5</a></small></li>
-          <li><a href="/wiki/hope-gu">Hope Gu</a><small>Hope opens the aperture</small></li>
+          <li><a href="/wiki/hope-gu">Hope Gu</a> <small>Hope opens the aperture</small></li>
           <li><a href="/wiki/ancestral-path">The Ancestral Path</a><small>Explore the companion scripture</small></li>
           <li><a href="/wiki/the-legends-of-ren-zu">The Legends of Ren Zu</a><small>Stories, figures and themes</small></li>
         </ul>
@@ -420,8 +421,9 @@
   </div>
 </div>
 
+</template><script>(function(){var t=document.getElementById("home-template");t.before(t.content);t.remove();})();</script>
 <!-- ================================================= ARTICLE VIEW ================================================= -->
-<div class="wiki-view" id="wiki-view" hidden>
+<div class="wiki-view" id="wiki-view">
   <header class="wiki-topbar" id="wiki-topbar">
     <a class="wiki-topbar-home" href="/mainpage/" aria-label="Back to the main page"><span class="wiki-topbar-logo" id="wiki-topbar-logo"></span></a>
     <span class="wiki-topbar-title" id="wiki-topbar-title" aria-hidden="true"></span>
@@ -429,7 +431,7 @@
   <div class="wiki-crumb" id="wiki-crumb" hidden><a href="/mainpage/">← Main Page</a><span>·</span><span id="crumb-here">Article</span></div>
   <div class="wiki-hero" id="wiki-hero">
     <div class="wiki-hero-inner">
-      <h1 id="wiki-title">Article</h1>
+      <h1 id="wiki-title">Mythbusting Gu Zhen Ren: Six Rumors the Tieba Faithful Keep Having to Debunk</h1>
       <div class="wiki-sub" id="wiki-sub">From the Gu Zhen Ren Encyclopedia</div>
       <div class="page-tools" id="page-tools"><a data-act="share" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l7 7-7 7v-4c-5 0-8 1.5-10 6 1-6 4-10 10-11z" fill="currentColor"/></svg><span class="lbl">Share</span></a><a data-act="talk" href="/wiki/discussion-center/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v12H8l-5 4z" fill="currentColor"/></svg><span class="lbl">Discussion</span></a><a data-act="watch" href="#" hidden><span class="lbl">☆ Save</span></a><a data-act="search" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="lbl">Search</span></a></div>
     </div>
@@ -438,7 +440,7 @@
     </div>
   </div>
   <div class="wiki-cols">
-    <article class="wiki-article" id="wiki-article"></article>
+    <article class="wiki-article" id="wiki-article"><p>Search “蛊真人” (Gu Zhen Ren’s own pen name) on Baidu, and the results come back almost entirely unrelated: a CCTV documentary about Miao ethnic minority gu-poison folklore, a totally different news story about a hacked social media account, nothing about the author or the banned novel that made his name. A <a href="https://zhuanlan.zhihu.com/p/2010732379464021617" target="_blank" rel="noopener noreferrer">2026 Zhihu analysis</a> that tried to run the same search came away with the same conclusion: “search engines have basically blacklisted or redirected the term entirely.” When the official record goes this quiet, a fandom does not stay quiet along with it: it starts filling the silence with its own guesses, and some of those guesses have had six years to calcify into things people now repeat as fact. Reverend Insanity’s own Baidu Tieba forum, 蛊真人吧, has spent years running its own informal fact-check desk against exactly this problem. Here is a tour through the rumor mill, and what actually holds up.</p><h3>Myth #1: “It just got unbanned” (it did not: you are thinking of the overseas listing)</h3><p>This is the most persistent rumor going, and it resurfaces every few months with a fresh wave of excited TikTok and Douyin videos. The confusion traces back to a real event: the English-language Qidian International listing of the novel went offline around January 2025 and was quietly restored months later, by most Tieba accounts’ reckoning sometime around September 2025. A detailed Tieba post dedicated specifically to killing this rumor laid out the timeline bluntly: the overseas listing had already been back for five or six months by the time certain bloggers started breathlessly reposting it as breaking news, citing a comment thread where a reader had already written “he’s back” months earlier. The mainland Chinese original (the actual <em>Reverend Insanity</em>, under its actual Chinese title) remains exactly where it has been since 2019: delisted, unrestorable without a government reversal, and not coming back because an overseas mirror flickered on and off. <strong>Verdict: false, by conflation.</strong> Something real happened; it just was not the thing people think happened, and it did not happen to the version of the book most fans actually care about.</p><h3>Myth #2: Soul Land’s author got Reverend Insanity banned out of jealousy</h3><p>This one shows up constantly in English-language discussion too, usually some version of: Tang Jia San Shao (唐家三少), author of the mega-hit <em>Soul Land</em> and a member of a cultural-policy advisory body, allegedly used his position to get a rival author’s book banned. It is a satisfying story: a literal industry titan, personally jealous, pulling government strings against a smaller writer. It is also a rumor the Tieba forum itself lists explicitly among the myths its own curated debunking-video playlist exists to kill, right alongside “will the protagonist get swapped partway through” and “is a side character based on the author’s real daughter.” Even fans repeating the theory on <a href="https://www.reddit.com/r/ReverendInsanity/comments/1g4hqu5/reverend_insanity_real_update/" target="_blank" rel="noopener noreferrer">r/ReverendInsanity</a> tend to hedge it themselves: “these are only rumors, I hate to be the one bringing them.” The documented reason for the ban is both less personal and far larger in scope: <em>Reverend Insanity</em> was one title among well over a million caught in 2019’s nationwide Jingwang (净网) web-fiction purge, officially flagged for “unhealthy values of violence, cruelty, and extreme individualism,” the same sweep that hit dozens of other dark-themed xianxia novels with no connection to Tang Jia San Shao at all. <strong>Verdict: unproven, and almost certainly a coincidence mistaken for a conspiracy.</strong></p><h3>Myth #3: The author secretly already finished writing the ending</h3><p>A durable piece of hopeful fan logic goes like this: Gu Zhen Ren surely wrote far ahead of where the ban caught him, so the actual ending of <em>Reverend Insanity</em> already exists somewhere, finished, just waiting for the ban to lift. It would be a nice thing to believe. The author has said, on the record, that it is not true. In a 10th-anniversary author Q&A hosted on Tieba, a reader asked directly whether he was continuing to write the book in secret. His answer was unambiguous: <em>“没有写”</em>, “Not writing it.” He went further, explicitly ruling out the stronger version of the rumor too: <em>“结局早就定好了，但存稿只有一点点，不存在所谓的‘早就写好了只是发不了’”</em>, “The ending was decided long ago, but I only have a small amount banked; there is no such thing as ‘it was already finished, it just can’t be published.’” <strong>Verdict: busted, in the author’s own words.</strong> The ending exists as an outline in his head, not as a stash of unpublished chapters in a drawer.</p><h3>Myth #4: “Ten Venerables team up to fight Fang Yuan” in one grand final battle</h3><p>This one is almost charming, because it is a rumor born entirely from fans over-reading a real interview answer. When asked in a Tieba Q&A whether a particular Gu would matter in the endgame, Gu Zhen Ren mentioned it related to “the final refinement of the Immortal Gu, and to the whole world ultimately challenging the final boss, Fang Yuan,” and from that single phrase, “the whole world challenges Fang Yuan,” the fandom extrapolated a specific, highly quotable mental image: all ten of the series’ Venerables teaming up for one climactic team fight. The author has had to shoot this down twice in the same interview thread, appending the same note both times: <em>“这里并非所谓的‘十尊战方源’，请勿谣传”</em>, “this is not the so-called ‘Ten Venerables vs. Fang Yuan,’ please do not spread this as rumor.” <strong>Verdict: busted by the author, directly, twice, in writing.</strong> The ending does involve a world-scale confrontation; it was never confirmed to be that specific ten-on-one shape.</p><h3>Myth #5: Reverend Insanity got “reskinned” and secretly republished in Japan</h3><p>Among the stranger rumors to go viral: a 2026 video claiming <em>Reverend Insanity</em> had been quietly relaunched on a Japanese platform under Kadokawa, with Fang Yuan renamed “Ryan” and the Spring Autumn Cicada Gu rebranded as something called “Nishi,” implying the novel had found a sneaky backdoor republication overseas by swapping out every identifying name. The claim spread far enough on Bilibili to need its own direct rebuttal video, explicitly titled as a debunking (“直接辟谣”) of the reskin story. No such Kadokawa edition exists. <strong>Verdict: false</strong>, though it says something about how starved this fandom is for good news that a claim this specific could spread at all before anyone checked it.</p><h3>Myth #6: The ban happened in 2020, not 2019</h3><p>A smaller, more forgivable mix-up: because Gu Zhen Ren’s most widely quoted reflection on the ban (the 2020 preface describing his depressive episode) is dated 2020, some retellings online have started citing 2020 as the year the novel itself was pulled. The removal itself happened in 2019, during the Jingwang crackdown; 2020 is simply when the author wrote about having survived the year before. <strong>Verdict: true date is 2019</strong>, a one-year drift that keeps creeping into casual summaries, including, occasionally, this encyclopedia’s own early drafts.</p><h3>Why the myths keep coming back</h3><p>None of this is unique to Reverend Insanity; every piece of media with an absent creator and a censored record develops its own folklore. What is unusual here is how actively the fandom has had to do the debunking itself, with no publisher, no official social account until recently, and for years no search engine willing to even surface the conversation. The Tieba forum’s own curated “rumor-debunking” video playlist exists for exactly this reason: when the official channels go silent, someone has to be the one saying, patiently, for the sixth time, no, that is not what happened. It is a strange kind of fan labor: not building new lore, but guarding the actual, confirmed version of events against a vacuum that never stops trying to fill itself with something more exciting.</p></article>
     <section class="profile-panel" id="profile-panel" aria-label="Your account" hidden>
   <div class="signup-welcome"><div><h2 class="signup-welcome-title"><span class="signup-welcome-large">WELCOME <em>to</em></span> <span class="signup-welcome-line">GU ZHEN REN ENCYCLOPEDIA</span></h2></div><div class="signup-art-controls"><a id="signup-art-credit" href="/wiki/gallery-file-ordinary-abyss/">Ren Zu in the Ordinary Abyss · Art: Ullasseu ↗</a></div></div>
   <div class="profile-panel-intro"><div class="account-avatar" id="profile-avatar" aria-hidden="true">G</div><div><span class="profile-panel-kicker">YOUR ACCOUNT</span><h1 id="profile-name">Your account</h1><p id="profile-username-label" hidden></p><p id="profile-description">Checking your sign-in…</p></div><a class="profile-edit-shortcut" id="profile-open-edit" href="/wiki/account-edit/" hidden>Edit profile</a></div>
@@ -828,7 +830,7 @@ window.OMNIARCH_ARTICLES = {
 <script defer src="/js/news-data.js?v=5fe20dd2ba"></script>
 <script defer src="/js/donghua-data.js?v=e0752302fa"></script>
 <script defer src="/js/gallery.js?v=a5938266a7"></script>
-<script defer src="/js/app.js?v=135430c650"></script>
+<script defer src="/js/app.js?v=5dc94f5910"></script>
 <script defer src="/js/page-previews.js?v=bbcb243460"></script>
 <script defer src="/js/auth-return.js?v=a1c646c28f"></script>
 <script defer src="/js/community-config.js?v=ce2cacfac2"></script>
