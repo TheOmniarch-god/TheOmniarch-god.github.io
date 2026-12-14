@@ -2,6 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://reverendinsanity.com.ng/</loc><priority>1.0</priority></url>
   <url><loc>https://reverendinsanity.com.ng/wiki/about/</loc><priority>0.8</priority></url>
+  <url><loc>https://reverendinsanity.com.ng/wiki/account/</loc><priority>0.8</priority></url>
+  <url><loc>https://reverendinsanity.com.ng/wiki/account-contributions/</loc><priority>0.8</priority></url>
+  <url><loc>https://reverendinsanity.com.ng/wiki/account-edit/</loc><priority>0.8</priority></url>
+  <url><loc>https://reverendinsanity.com.ng/wiki/account-notifications/</loc><priority>0.8</priority></url>
+  <url><loc>https://reverendinsanity.com.ng/wiki/account-sandbox/</loc><priority>0.8</priority></url>
+  <url><loc>https://reverendinsanity.com.ng/wiki/account-watchlist/</loc><priority>0.8</priority></url>
   <url><loc>https://reverendinsanity.com.ng/wiki/adaptations/</loc><priority>0.8</priority></url>
   <url><loc>https://reverendinsanity.com.ng/wiki/ancestral-path/</loc><priority>0.8</priority></url>
   <url><loc>https://reverendinsanity.com.ng/wiki/aperture/</loc><priority>0.8</priority></url>
@@ -5557,6 +5563,7 @@
   <url><loc>https://reverendinsanity.com.ng/wiki/righteous-path/</loc><priority>0.8</priority></url>
   <url><loc>https://reverendinsanity.com.ng/wiki/river-of-time/</loc><priority>0.8</priority></url>
   <url><loc>https://reverendinsanity.com.ng/wiki/shen-cui/</loc><priority>0.8</priority></url>
+  <url><loc>https://reverendinsanity.com.ng/wiki/signup/</loc><priority>0.8</priority></url>
   <url><loc>https://reverendinsanity.com.ng/wiki/spear-bamboo/</loc><priority>0.8</priority></url>
   <url><loc>https://reverendinsanity.com.ng/wiki/spirit-spring/</loc><priority>0.8</priority></url>
   <url><loc>https://reverendinsanity.com.ng/wiki/spring-autumn-cicada/</loc><priority>0.8</priority></url>
